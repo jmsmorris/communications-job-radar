@@ -6,6 +6,7 @@ its publish command; `check` exits non-zero until the minimums in the routine pr
 
   python3 scripts/check_coverage.py add board  <employer>  <ok|empty|blocked|search>
   python3 scripts/check_coverage.py add jobboard <name>    <ok|search|blocked>
+                                                          (commsjobs is logged by scripts/commsjobs.py, which reads its JSON list)
   python3 scripts/check_coverage.py add search <query>     <ok> [--ats]
   python3 scripts/check_coverage.py add lead   <name>      <pending|opened|screened>
   python3 scripts/check_coverage.py check                  # prints totals, exit 1 if short
@@ -20,7 +21,7 @@ import json, os, sys
 
 LOG = os.environ.get('COV_LOG', '/tmp/cov.log')
 MIN_BOARDS, MIN_SEARCHES, MIN_ATS = 20, 15, 6
-JOBBOARDS = ['sportswork', 'sirc', 'charityvillage', 'jobbank', 'ops', 'toronto', 'hamilton', 'gcjobs']
+JOBBOARDS = ['sportswork', 'sirc', 'charityvillage', 'jobbank', 'ops', 'toronto', 'hamilton', 'gcjobs', 'commsjobs']
 
 
 def read():
