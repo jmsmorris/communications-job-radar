@@ -3,7 +3,7 @@
   "mozilla": {
    "url": "",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "changedotorgsourcing": {
@@ -15,7 +15,7 @@
   "maintainx": {
    "url": "https://api.ashbyhq.com/posting-api/job-board/maintainx",
    "method": "ashby",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "mercury": {
@@ -33,13 +33,13 @@
   "wealthsimple": {
    "url": "https://api.ashbyhq.com/posting-api/job-board/wealthsimple",
    "method": "ashby",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "faire": {
    "url": "",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "clio": {
@@ -51,13 +51,13 @@
   "ada": {
    "url": "https://boards-api.greenhouse.io/v1/boards/ada18/jobs",
    "method": "greenhouse",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "1password": {
    "url": "https://jobs.ashbyhq.com/1password",
    "method": "ashby",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "shopify": {
@@ -69,7 +69,7 @@
   "hootsuite": {
    "url": "",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "thescore": {
@@ -99,13 +99,13 @@
   "stackadapt": {
    "url": "",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "achievers": {
    "url": "https://api.lever.co/v0/postings/achievers?mode=json",
    "method": "lever",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "ecobee": {
@@ -117,7 +117,7 @@
   "eqbank": {
    "url": "",
    "method": "lever",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "flynncompanies": {
@@ -135,7 +135,7 @@
   "neo": {
    "url": "https://api.ashbyhq.com/posting-api/job-board/neofinancial",
    "method": "ashby",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "paymentus": {
@@ -147,13 +147,13 @@
   "lightspeedhq": {
    "url": "https://api.ashbyhq.com/posting-api/job-board/lightspeedhq",
    "method": "ashby",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "cohere": {
    "url": "",
    "method": "ashby",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "knockri": {
@@ -165,19 +165,19 @@
   "td": {
    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "cibc": {
    "url": "https://cibc.wd3.myworkdayjobs.com/search",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "manulife": {
    "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "rogers": {
@@ -189,25 +189,25 @@
   "mlse": {
    "url": "https://mlse.wd3.myworkdayjobs.com/mlse",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "mars": {
    "url": "https://mars.wd3.myworkdayjobs.com/External",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "fidelity-canada": {
    "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "four-seasons": {
    "url": "https://fourseasons.wd3.myworkdayjobs.com/search",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "interpublic-omc": {
@@ -225,19 +225,19 @@
   "aip-connect": {
    "url": "https://jobs.lever.co/aipconnect",
    "method": "lever",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "caseware": {
    "url": "https://jobs.lever.co/caseware",
    "method": "lever",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "viral-nation": {
    "url": "https://job-boards.greenhouse.io/viralnation",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "directive": {
@@ -249,7 +249,7 @@
   "csmc": {
    "url": "https://csmc.bamboohr.com/careers",
    "method": "bamboohr",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "rethink": {
@@ -261,13 +261,13 @@
   "sportswork": {
    "url": "https://sportswork.ca/wp-json/wp/v2/job-listings",
    "method": "html",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "league": {
    "url": "https://boards-api.greenhouse.io/v1/boards/leagueinc/jobs",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "workleap": {
@@ -297,7 +297,7 @@
   "colab": {
    "url": "https://boards-api.greenhouse.io/v1/boards/colabsoftware/jobs",
    "method": "greenhouse",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "knak": {
@@ -315,7 +315,7 @@
   "paralympic": {
    "url": "https://paralympic.bamboohr.com/careers",
    "method": "bamboohr",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "halton-healthcare": {
@@ -327,19 +327,19 @@
   "bmo": {
    "url": "https://bmo.wd3.myworkdayjobs.com/External",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "questrade": {
    "url": "https://job-boards.greenhouse.io/questrade",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "toronto": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "city-of-toronto": {
@@ -351,43 +351,43 @@
   "sirc": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "charityvillage": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "jobbank": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "ops": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "hamilton": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "gcjobs": {
    "url": "",
    "method": "search",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "hillel": {
    "url": "https://job-boards.greenhouse.io/hillel",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "afptoronto": {
@@ -417,7 +417,7 @@
   "uja": {
    "url": "https://uja.bamboohr.com/careers/list",
    "method": "bamboohr",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "hamilton-health-sciences": {
@@ -513,7 +513,7 @@
   "brocku": {
    "url": "",
    "method": "html",
-   "lastChecked": "2026-11-25",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "toronto-public-library": {
@@ -531,7 +531,7 @@
   "city-of-hamilton": {
    "url": "https://cityofhamilton.bamboohr.com/careers",
    "method": "bamboohr",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "mississauga": {
@@ -555,49 +555,49 @@
   "hoopp": {
    "url": "https://hoopp.wd10.myworkdayjobs.com/hoopp",
    "method": "workday",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "omers": {
    "url": "https://omers.wd3.myworkdayjobs.com/omers_External",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "enbridge": {
    "url": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "rbc": {
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "sunlife": {
    "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
    "method": "workday",
-   "lastChecked": "2026-11-27",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "pcpa": {
    "url": "https://pcpacorp.bamboohr.com/careers",
    "method": "bamboohr",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "national-pr": {
    "url": "https://job-boards.greenhouse.io/national",
    "method": "greenhouse",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   },
   "craft-pr": {
    "url": "https://jobs.lever.co/bloom",
    "method": "lever",
-   "lastChecked": "2026-11-28",
+   "lastChecked": "2026-11-30",
    "lastResult": "ok"
   }
  }
