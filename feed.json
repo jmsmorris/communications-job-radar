@@ -1,461 +1,461 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:11:19-05:00",
-  "isSampleData": false,
-  "source": "Daily Communications Job Feed automation",
-  "excludedClosed": [],
-  "notes": "Run 2026-12-03 (scheduled): 33 employer boards read, 8 of 9 job boards (Comms Jobs Canada blocked, waived), 19 searches (6 ATS-restricted), 11 leads screened. 0 added; 9 carried-over roles re-checked and still open; 0 closed.",
-  "jobs": [
-    {
-      "company": "Toronto Hydro",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "onsiteDays": 3,
-      "posted": "2026-11-16",
-      "deadline": "Not stated",
-      "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "sector": "Energy, engineering & infrastructure",
-      "peopleLeadership": "yes",
-      "orgSize": "large",
-      "labels": [],
-      "benefits": [
-        "pension",
-        "extended health"
-      ],
-      "benefitsChecked": true,
-      "employerCheck": {
-        "layoffs": "No 2026 layoffs found; Toronto Hydro was still posting roles in late Nov 2026 (company job board).",
-        "leadershipTenure": "VP, Public Affairs & Marketing posted Feb 2026, director roles posted Jul 2026 (Toronto Hydro careers); incumbent not found.",
-        "internalPromotion": "Careers site says many managers were promoted from within (Toronto Hydro, 2026); company's own claim.",
-        "staffReviews": "Glassdoor 3.7/5, Indeed 4.1/5; pay and pension praised, slow promotion a common complaint (2026 snapshot)."
-      },
-      "employerCheckOn": "2026-11-30",
-      "addedBy": "Jacob (manual)",
-      "rank": 1,
-      "id": "toronto-hydro-manager-internal-communications-events",
-      "title": "Manager, Internal Communications & Events",
-      "cluster": "Internal / Employee Communications",
-      "tier": "Strongest fit",
-      "url": "https://jobs.torontohydro.com/job/Toronto-Manager%2C-Internal-Communications-&-Events-ON/608082817/",
-      "summary": "Leads internal communications strategy, employee campaigns, internal publications, executive messaging and corporate events such as town halls at a large utility. Advises senior leaders, measures engagement and leads a communications team. Existing vacancy; hybrid, with three office days (Tuesday to Thursday); 100% employer-paid health and dental and an OMERS pension.",
-      "fit": "Employee-facing content, executive messaging and speaking notes, and in-house publications at UJA map to the internal communications and executive messaging work.",
-      "gap": "Seven to 10 years of corporate communications and large-scale event production are asked for; event activations and change communications are not shown on your resume.",
-      "titleSeniority": "Manager (plain Manager level)",
-      "payStatus": "meets target",
-      "arrangement": "Hybrid",
-      "flags": [],
-      "priority": 8.0
-    },
-    {
-      "id": "nieuport-aviation-senior-manager-communications",
-      "company": "Nieuport Aviation (Billy Bishop Toronto City Airport terminal)",
-      "title": "Senior Manager, Communications",
-      "cluster": "Corporate / Internal & External Communications",
-      "tier": "Strongest fit",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "posted": "Not stated",
-      "deadline": "Not stated",
-      "salary": "Salary not stated",
-      "summary": "Organization's communications lead reporting to the Chief Strategy Officer: narratives and campaigns, executive comms and thought leadership, media relations and issues response.",
-      "fit": "Content leadership at UJA, digital communications and media relations at AthletesCAN and agency PR at Mile 27 PR cover a broad corporate communications mandate.",
-      "gap": "Posting asks for: 7+ years progressively senior communications incl. 4+ years leading comms; bilingualism a strong asset.",
-      "url": "https://secure.collage.co/jobs/nieuportaviation/65240",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "newOn": "2026-11-07",
-      "sector": "Energy, engineering & infrastructure",
-      "rank": 2,
-      "titleSeniority": "senior manager (one step above past titles)",
-      "peopleLeadership": "likely",
-      "payStatus": "pay not stated",
-      "arrangement": "Hybrid",
-      "priority": 4.0,
-      "benefits": [
-        "RRSP match",
-        "extended health"
-      ],
-      "rescoredOn": "2026-11-12",
-      "flags": [],
-      "employerCheck": {
-        "layoffs": "not found",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "not found"
-      },
-      "employerCheckOn": "2026-11-12"
-    },
-    {
-      "company": "Toronto Hydro",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "onsiteDays": 3,
-      "posted": "2026-11-16",
-      "deadline": "Not stated",
-      "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "sector": "Energy, engineering & infrastructure",
-      "peopleLeadership": "yes",
-      "orgSize": "large",
-      "labels": [],
-      "benefits": [
-        "pension",
-        "extended health"
-      ],
-      "benefitsChecked": true,
-      "employerCheck": {
-        "layoffs": "No 2026 layoffs found; Toronto Hydro was still posting roles in late Nov 2026 (company job board).",
-        "leadershipTenure": "VP, Public Affairs & Marketing posted Feb 2026, director roles posted Jul 2026 (Toronto Hydro careers); incumbent not found.",
-        "internalPromotion": "Careers site says many managers were promoted from within (Toronto Hydro, 2026); company's own claim.",
-        "staffReviews": "Glassdoor 3.7/5, Indeed 4.1/5; pay and pension praised, slow promotion a common complaint (2026 snapshot)."
-      },
-      "employerCheckOn": "2026-11-30",
-      "addedBy": "Jacob (manual)",
-      "rank": 3,
-      "id": "toronto-hydro-manager-external-communications-marketing-brand",
-      "title": "Manager, External Communications (Marketing and Brand)",
-      "cluster": "Corporate / Internal & External Communications",
-      "tier": "Good fit with stretch",
-      "url": "https://jobs.torontohydro.com/job/Toronto-Manager%2C-External-Communications-%28Marketing-and-Brand%29-ON/608082617/",
-      "summary": "Leads external communications, media relations, brand strategy, marketing and advertising at a large utility. Advises senior leaders, manages agency partners and budgets, and builds a communications team. Existing vacancy; hybrid, with three office days (Tuesday to Thursday); 100% employer-paid health and dental and an OMERS pension.",
-      "fit": "Media relations and digital leadership at AthletesCAN, plus agency-side PR at Mile 27, match the external communications, media relations and digital work.",
-      "gap": "The posting leans toward marketing, paid advertising, brand management and agency budgets, plus crisis and issues communications, which your resume does not show.",
-      "titleSeniority": "Manager (plain Manager level)",
-      "payStatus": "meets target",
-      "arrangement": "Hybrid",
-      "flags": [],
-      "priority": 8.0
-    },
-    {
-      "id": "rethink-pr-manager",
-      "company": "Rethink",
-      "title": "PR Manager",
-      "cluster": "Agency PR / Account Leadership",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "posted": "2026-10-15",
-      "deadline": "Not stated",
-      "salary": "$70K - $80K per year",
-      "summary": "Agency PR manager developing integrated PR and content programs for national consumer brands.",
-      "fit": "Co-founding Mile 27 PR plus serving as AthletesCAN's primary media contact give direct agency PR and client-service experience.",
-      "gap": "Posting asks for: 3–5 years PR experience incl. 1–2 years at manager level.",
-      "url": "https://rethinkcanada.bamboohr.com/careers/239",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "newOn": "2026-11-07",
-      "sector": "PR, marketing & consulting agencies",
-      "rank": 4,
-      "titleSeniority": "manager-level",
-      "peopleLeadership": "likely",
-      "payStatus": "above floor",
-      "arrangement": "Hybrid",
-      "priority": 4.0,
-      "rescoredOn": "2026-11-12",
-      "benefitsChecked": false,
-      "flags": [],
-      "employerCheck": {
-        "layoffs": "About 30 laid off in 2020 pandemic, salaries later restored (Strategy); no recent cuts found",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "Glassdoor, small sample: favouritism and tenure over merit cited (Jan-Feb 2026), some praise team and work"
-      },
-      "employerCheckOn": "2026-11-12"
-    },
-    {
-      "id": "avanade-americas-integrated-communications-lead-r00372029",
-      "company": "Avanade",
-      "title": "Americas Integrated Communications Lead",
-      "cluster": "Executive Communications / Corporate PR",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Not stated",
-      "posted": "Not stated",
-      "deadline": "Not stated",
-      "salary": "$88,600–$138,600/year (ON/BC/NB range)",
-      "summary": "Regional communications lead and partner to the Americas President: owns internal and external plan, executive messaging and thought leadership, directing specialist teams and agencies.",
-      "fit": "Executive speaking notes, senior-leadership advisory and agency PR experience map to the executive-communications and integrated-plan mandate.",
-      "gap": "Posting asks for 8 years of communications across in-house and agency; large, multinational tech-consulting setting with frequent restructuring reported.",
-      "url": "https://www.accenture.com/ca-en/careers/jobdetails?id=R00372029_en",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "newOn": "2026-12-01",
-      "sector": "Technology",
-      "rank": 5,
-      "titleSeniority": "lead (senior communications role, pay tops above $75K)",
-      "peopleLeadership": "not stated",
-      "orgSize": "large",
-      "benefits": [],
-      "benefitsChecked": false,
-      "employerCheck": {
-        "layoffs": "Reviews cite frequent layoffs; corporate functions absorbed into Accenture Mar 2025 (Glassdoor)",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "Mixed: Indeed 3.6/5, job security 3.0 (May 2026)"
-      },
-      "employerCheckOn": "2026-12-01",
-      "payStatus": "meets target",
-      "arrangement": "Not stated",
-      "flags": [],
-      "priority": 3.0
-    },
-    {
-      "id": "uhn-foundation-senior-copywriter",
-      "company": "UHN Foundation",
-      "title": "Senior Copywriter",
-      "cluster": "Fundraising / Philanthropic Communications",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "onsiteDays": 2,
-      "posted": "Not stated",
-      "deadline": "Not stated",
-      "salary": "$92,000 - $96,000 per year",
-      "summary": "Senior Copywriter at UHN Foundation (hospital foundation), reporting to the Director, Brand and Creative. Permanent full-time, hybrid (2+ office days).",
-      "fit": "Hospital-foundation content and donor storytelling builds on your UJA content leadership and CP-style editing.",
-      "gap": "Individual-contributor copywriting title, below your Manager level; 5+ years copywriting required.",
-      "url": "https://login.hrwize.com/hr/recruitment/role/9615c99c11618cd88afdb71e145320f9/53620",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "sector": "Health & hospital",
-      "mission": "Health & wellness",
-      "peopleLeadership": "no",
-      "orgSize": "large",
-      "addedBy": "Jacob (manual, already applied)",
-      "titleSeniority": "Senior Copywriter (IC)",
-      "rank": 6,
-      "payStatus": "above floor",
-      "arrangement": "Hybrid",
-      "flags": [
-        "no pension",
-        "no benefits mentioned"
-      ],
-      "priority": 2.0
-    },
-    {
-      "id": "boson-ai-communications-manager-toronto",
-      "company": "Boson AI",
-      "title": "Communications Manager (Toronto)",
-      "cluster": "Corporate / Internal & External Communications",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "onsiteDays": 3,
-      "posted": "2026-11-13",
-      "deadline": "Not stated",
-      "salary": "CAD $120,000–$155,000/year",
-      "summary": "First communications hire at a speech-AI startup: owns social channels and developer/customer newsletters, coordinates launches and works day to day with the PR agency.",
-      "fit": "Newsletter and content leadership at UJA, social growth and media contact at AthletesCAN and agency PR at Mile 27 PR map directly to the newsletter, social and agency-partner mandate.",
-      "gap": "Posting asks for 3–5+ years of tech communications and fast learning of AI/API products; social-heavy, no stated people leadership, 3 office days a week.",
-      "url": "https://jobs.lever.co/bosonai/8779cf10-789a-4abb-b456-18ca1ecd9d35",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "newOn": "2026-12-01",
-      "sector": "Technology",
-      "rank": 7,
-      "titleSeniority": "manager (matches highest title held)",
-      "peopleLeadership": "no",
-      "orgSize": "small",
-      "labels": [
-        "social-heavy",
-        "small or early-stage",
-        "sole communicator"
-      ],
-      "benefits": [],
-      "benefitsChecked": true,
-      "employerCheck": {
-        "layoffs": "not found; no layoffs reported (search, Dec 2026)",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "not found"
-      },
-      "employerCheckOn": "2026-12-01",
-      "payStatus": "meets target",
-      "arrangement": "Hybrid",
-      "flags": [
-        "no pension",
-        "no benefits mentioned"
-      ],
-      "priority": -7.0
-    },
-    {
-      "id": "loblaw-senior-manager-communications-r2000736784",
-      "company": "Loblaw Companies Limited",
-      "title": "Senior Manager, Communications",
-      "cluster": "Corporate / Internal & External Communications",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Brampton",
-      "work": "Hybrid",
-      "onsiteDays": 4,
-      "posted": "2026-11-25",
-      "deadline": "Not stated",
-      "salary": "$100,000–$132,000/year",
-      "summary": "Corporate communications partner to the CHRO and CFO: culture, benefits and transformation messaging, reputation and issues management; leads one direct report.",
-      "fit": "Internal and executive communications at UJA and senior-leadership advisory with content calendars match the colleague-engagement and storytelling mandate.",
-      "gap": "Posting asks for 7+ years of progressive internal and external corporate communications; 4 office days a week in Brampton.",
-      "url": "https://careers.loblaw.ca/senior-manager-communications/job/R2000736784",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "newOn": "2026-12-01",
-      "sector": "Retail & consumer goods",
-      "rank": 8,
-      "titleSeniority": "senior manager (one step above past titles)",
-      "peopleLeadership": "yes",
-      "orgSize": "large",
-      "benefits": [],
-      "benefitsChecked": false,
-      "employerCheck": {
-        "layoffs": "Head office cuts in earlier years (about 275 roles, Brampton); no 2026 head office cuts found (trade press)",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "not found"
-      },
-      "employerCheckOn": "2026-12-01",
-      "payStatus": "meets target",
-      "arrangement": "Hybrid",
-      "flags": [
-        "heavy on-site"
-      ],
-      "priority": 3.0
-    },
-    {
-      "id": "ohtn-director-communications",
-      "company": "Ontario HIV Treatment Network (OHTN)",
-      "title": "Director, Communications",
-      "cluster": "University / Research Communications",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "posted": "2026-10-23",
-      "deadline": "Not stated",
-      "salary": "$100,000–$112,000 CAD/year",
-      "summary": "Lead communications for a provincial HIV research, knowledge-translation and community network, reporting to the Senior Director, Strategic Operations.",
-      "fit": "MA in Applied Health Sciences and research-communication skills plus nonprofit content leadership fit a KT-heavy director role.",
-      "gap": "Director scope and HIV/health-equity research translation are a stretch; French is an asset only; minimum three office days a week.",
-      "url": "https://www.ohtn.on.ca/wp-content/uploads/2026/10/2026.20-director-communications.pdf",
-      "verified": true,
-      "verifiedOn": "2026-12-03",
-      "rank": 9,
-      "sector": "Health & hospital",
-      "urlSource": "employer",
-      "titleSeniority": "director-level (above past titles)",
-      "mission": "Health & wellness",
-      "peopleLeadership": "likely",
-      "payStatus": "meets target",
-      "arrangement": "Hybrid",
-      "priority": 7.0,
-      "rescoredOn": "2026-11-12",
-      "benefitsChecked": false,
-      "flags": [],
-      "employerCheck": {
-        "layoffs": "No OHTN layoffs reported in searches",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "not found"
-      },
-      "employerCheckOn": "2026-11-12"
-    }
-  ],
-  "feedbackLearning": {
-    "available": true,
-    "exportedAt": "2026-11-24T21:33:28.240Z",
-    "signals": {
-      "fit": 39,
-      "notFit": 159,
-      "withNotes": 29
-    },
-    "adjustments": [
-      {
-        "effect": "Employers you ruled out are excluded",
-        "basis": "2 employers"
-      },
-      {
-        "effect": "Sectors excluded: Gambling, Religious organization, Tobacco",
-        "basis": "ruled out or never considered"
-      },
-      {
-        "effect": "Roles requiring French fluency ranked lower",
-        "basis": "from your notes"
-      },
-      {
-        "effect": "Roles with pay topping out under $80K ranked lower",
-        "basis": "0 of 13 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Other employers ranked lower",
-        "basis": "0 of 5 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Below-target-level roles ranked lower",
-        "basis": "3 of 55 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Coordinator / specialist / officer titles ranked lower",
-        "basis": "4 of 42 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Government & public agencies employers ranked higher",
-        "basis": "2 of 5 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Health & wellness employers ranked higher",
-        "basis": "8 of 22 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Financial services & insurance employers ranked higher",
-        "basis": "8 of 21 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Technology employers ranked higher",
-        "basis": "10 of 26 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Media, telecom & entertainment employers ranked higher",
-        "basis": "2 of 4 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Health & hospital employers ranked higher",
-        "basis": "8 of 15 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Sport & recreation employers ranked higher",
-        "basis": "3 of 4 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Fundraising & philanthropic communications roles ranked higher",
-        "basis": "8 of 12 picks were Fit or Applied, vs 20% overall"
-      },
-      {
-        "effect": "Research & knowledge-translation communications roles ranked higher",
-        "basis": "3 of 3 picks were Fit or Applied, vs 20% overall"
-      }
-    ],
-    "notices": []
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-04T03:12:33-05:00",
+ "isSampleData": false,
+ "source": "Daily Communications Job Feed automation",
+ "excludedClosed": [],
+ "notes": "Run 2026-12-04 (scheduled): 22 employer boards read, 9 of 9 job boards, 16 searches (6 ATS-restricted), 18 leads opened or screened. 0 added (2 matching roles were already ruled out by feedback); 9 carried-over roles re-checked and still open; 0 closed.",
+ "jobs": [
+  {
+   "company": "Toronto Hydro",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "onsiteDays": 3,
+   "posted": "2026-11-16",
+   "deadline": "Not stated",
+   "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "sector": "Energy, engineering & infrastructure",
+   "peopleLeadership": "yes",
+   "orgSize": "large",
+   "labels": [],
+   "benefits": [
+    "pension",
+    "extended health"
+   ],
+   "benefitsChecked": true,
+   "employerCheck": {
+    "layoffs": "No 2026 layoffs found; Toronto Hydro was still posting roles in late Nov 2026 (company job board).",
+    "leadershipTenure": "VP, Public Affairs & Marketing posted Feb 2026, director roles posted Jul 2026 (Toronto Hydro careers); incumbent not found.",
+    "internalPromotion": "Careers site says many managers were promoted from within (Toronto Hydro, 2026); company's own claim.",
+    "staffReviews": "Glassdoor 3.7/5, Indeed 4.1/5; pay and pension praised, slow promotion a common complaint (2026 snapshot)."
+   },
+   "employerCheckOn": "2026-11-30",
+   "addedBy": "Jacob (manual)",
+   "rank": 1,
+   "id": "toronto-hydro-manager-internal-communications-events",
+   "title": "Manager, Internal Communications & Events",
+   "cluster": "Internal / Employee Communications",
+   "tier": "Strongest fit",
+   "url": "https://jobs.torontohydro.com/job/Toronto-Manager%2C-Internal-Communications-&-Events-ON/608082817/",
+   "summary": "Leads internal communications strategy, employee campaigns, internal publications, executive messaging and corporate events such as town halls at a large utility. Advises senior leaders, measures engagement and leads a communications team. Existing vacancy; hybrid, with three office days (Tuesday to Thursday); 100% employer-paid health and dental and an OMERS pension.",
+   "fit": "Employee-facing content, executive messaging and speaking notes, and in-house publications at UJA map to the internal communications and executive messaging work.",
+   "gap": "Seven to 10 years of corporate communications and large-scale event production are asked for; event activations and change communications are not shown on your resume.",
+   "titleSeniority": "Manager (plain Manager level)",
+   "payStatus": "meets target",
+   "arrangement": "Hybrid",
+   "flags": [],
+   "priority": 8.0
   },
-  "excludedSectors": [
-    "Gambling",
-    "Religious organization",
-    "Tobacco"
+  {
+   "id": "nieuport-aviation-senior-manager-communications",
+   "company": "Nieuport Aviation (Billy Bishop Toronto City Airport terminal)",
+   "title": "Senior Manager, Communications",
+   "cluster": "Corporate / Internal & External Communications",
+   "tier": "Strongest fit",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "posted": "Not stated",
+   "deadline": "Not stated",
+   "salary": "Salary not stated",
+   "summary": "Organization's communications lead reporting to the Chief Strategy Officer: narratives and campaigns, executive comms and thought leadership, media relations and issues response.",
+   "fit": "Content leadership at UJA, digital communications and media relations at AthletesCAN and agency PR at Mile 27 PR cover a broad corporate communications mandate.",
+   "gap": "Posting asks for: 7+ years progressively senior communications incl. 4+ years leading comms; bilingualism a strong asset.",
+   "url": "https://secure.collage.co/jobs/nieuportaviation/65240",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "newOn": "2026-11-07",
+   "sector": "Energy, engineering & infrastructure",
+   "rank": 2,
+   "titleSeniority": "senior manager (one step above past titles)",
+   "peopleLeadership": "likely",
+   "payStatus": "pay not stated",
+   "arrangement": "Hybrid",
+   "priority": 4.0,
+   "benefits": [
+    "RRSP match",
+    "extended health"
+   ],
+   "rescoredOn": "2026-11-12",
+   "flags": [],
+   "employerCheck": {
+    "layoffs": "not found",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "not found"
+   },
+   "employerCheckOn": "2026-11-12"
+  },
+  {
+   "company": "Toronto Hydro",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "onsiteDays": 3,
+   "posted": "2026-11-16",
+   "deadline": "Not stated",
+   "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "sector": "Energy, engineering & infrastructure",
+   "peopleLeadership": "yes",
+   "orgSize": "large",
+   "labels": [],
+   "benefits": [
+    "pension",
+    "extended health"
+   ],
+   "benefitsChecked": true,
+   "employerCheck": {
+    "layoffs": "No 2026 layoffs found; Toronto Hydro was still posting roles in late Nov 2026 (company job board).",
+    "leadershipTenure": "VP, Public Affairs & Marketing posted Feb 2026, director roles posted Jul 2026 (Toronto Hydro careers); incumbent not found.",
+    "internalPromotion": "Careers site says many managers were promoted from within (Toronto Hydro, 2026); company's own claim.",
+    "staffReviews": "Glassdoor 3.7/5, Indeed 4.1/5; pay and pension praised, slow promotion a common complaint (2026 snapshot)."
+   },
+   "employerCheckOn": "2026-11-30",
+   "addedBy": "Jacob (manual)",
+   "rank": 3,
+   "id": "toronto-hydro-manager-external-communications-marketing-brand",
+   "title": "Manager, External Communications (Marketing and Brand)",
+   "cluster": "Corporate / Internal & External Communications",
+   "tier": "Good fit with stretch",
+   "url": "https://jobs.torontohydro.com/job/Toronto-Manager%2C-External-Communications-%28Marketing-and-Brand%29-ON/608082617/",
+   "summary": "Leads external communications, media relations, brand strategy, marketing and advertising at a large utility. Advises senior leaders, manages agency partners and budgets, and builds a communications team. Existing vacancy; hybrid, with three office days (Tuesday to Thursday); 100% employer-paid health and dental and an OMERS pension.",
+   "fit": "Media relations and digital leadership at AthletesCAN, plus agency-side PR at Mile 27, match the external communications, media relations and digital work.",
+   "gap": "The posting leans toward marketing, paid advertising, brand management and agency budgets, plus crisis and issues communications, which your resume does not show.",
+   "titleSeniority": "Manager (plain Manager level)",
+   "payStatus": "meets target",
+   "arrangement": "Hybrid",
+   "flags": [],
+   "priority": 8.0
+  },
+  {
+   "id": "rethink-pr-manager",
+   "company": "Rethink",
+   "title": "PR Manager",
+   "cluster": "Agency PR / Account Leadership",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "posted": "2026-10-15",
+   "deadline": "Not stated",
+   "salary": "$70K - $80K per year",
+   "summary": "Agency PR manager developing integrated PR and content programs for national consumer brands.",
+   "fit": "Co-founding Mile 27 PR plus serving as AthletesCAN's primary media contact give direct agency PR and client-service experience.",
+   "gap": "Posting asks for: 3–5 years PR experience incl. 1–2 years at manager level.",
+   "url": "https://rethinkcanada.bamboohr.com/careers/239",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "newOn": "2026-11-07",
+   "sector": "PR, marketing & consulting agencies",
+   "rank": 4,
+   "titleSeniority": "manager-level",
+   "peopleLeadership": "likely",
+   "payStatus": "above floor",
+   "arrangement": "Hybrid",
+   "priority": 4.0,
+   "rescoredOn": "2026-11-12",
+   "benefitsChecked": false,
+   "flags": [],
+   "employerCheck": {
+    "layoffs": "About 30 laid off in 2020 pandemic, salaries later restored (Strategy); no recent cuts found",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "Glassdoor, small sample: favouritism and tenure over merit cited (Jan-Feb 2026), some praise team and work"
+   },
+   "employerCheckOn": "2026-11-12"
+  },
+  {
+   "id": "avanade-americas-integrated-communications-lead-r00372029",
+   "company": "Avanade",
+   "title": "Americas Integrated Communications Lead",
+   "cluster": "Executive Communications / Corporate PR",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Not stated",
+   "posted": "Not stated",
+   "deadline": "Not stated",
+   "salary": "$88,600–$138,600/year (ON/BC/NB range)",
+   "summary": "Regional communications lead and partner to the Americas President: owns internal and external plan, executive messaging and thought leadership, directing specialist teams and agencies.",
+   "fit": "Executive speaking notes, senior-leadership advisory and agency PR experience map to the executive-communications and integrated-plan mandate.",
+   "gap": "Posting asks for 8 years of communications across in-house and agency; large, multinational tech-consulting setting with frequent restructuring reported.",
+   "url": "https://www.accenture.com/ca-en/careers/jobdetails?id=R00372029_en",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "newOn": "2026-12-01",
+   "sector": "Technology",
+   "rank": 5,
+   "titleSeniority": "lead (senior communications role, pay tops above $75K)",
+   "peopleLeadership": "not stated",
+   "orgSize": "large",
+   "benefits": [],
+   "benefitsChecked": false,
+   "employerCheck": {
+    "layoffs": "Reviews cite frequent layoffs; corporate functions absorbed into Accenture Mar 2025 (Glassdoor)",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "Mixed: Indeed 3.6/5, job security 3.0 (May 2026)"
+   },
+   "employerCheckOn": "2026-12-01",
+   "payStatus": "meets target",
+   "arrangement": "Not stated",
+   "flags": [],
+   "priority": 3.0
+  },
+  {
+   "id": "uhn-foundation-senior-copywriter",
+   "company": "UHN Foundation",
+   "title": "Senior Copywriter",
+   "cluster": "Fundraising / Philanthropic Communications",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "onsiteDays": 2,
+   "posted": "Not stated",
+   "deadline": "Not stated",
+   "salary": "$92,000 - $96,000 per year",
+   "summary": "Senior Copywriter at UHN Foundation (hospital foundation), reporting to the Director, Brand and Creative. Permanent full-time, hybrid (2+ office days).",
+   "fit": "Hospital-foundation content and donor storytelling builds on your UJA content leadership and CP-style editing.",
+   "gap": "Individual-contributor copywriting title, below your Manager level; 5+ years copywriting required.",
+   "url": "https://login.hrwize.com/hr/recruitment/role/9615c99c11618cd88afdb71e145320f9/53620",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "sector": "Health & hospital",
+   "mission": "Health & wellness",
+   "peopleLeadership": "no",
+   "orgSize": "large",
+   "addedBy": "Jacob (manual, already applied)",
+   "titleSeniority": "Senior Copywriter (IC)",
+   "rank": 6,
+   "payStatus": "above floor",
+   "arrangement": "Hybrid",
+   "flags": [
+    "no pension",
+    "no benefits mentioned"
+   ],
+   "priority": 2.0
+  },
+  {
+   "id": "boson-ai-communications-manager-toronto",
+   "company": "Boson AI",
+   "title": "Communications Manager (Toronto)",
+   "cluster": "Corporate / Internal & External Communications",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "onsiteDays": 3,
+   "posted": "2026-11-13",
+   "deadline": "Not stated",
+   "salary": "CAD $120,000–$155,000/year",
+   "summary": "First communications hire at a speech-AI startup: owns social channels and developer/customer newsletters, coordinates launches and works day to day with the PR agency.",
+   "fit": "Newsletter and content leadership at UJA, social growth and media contact at AthletesCAN and agency PR at Mile 27 PR map directly to the newsletter, social and agency-partner mandate.",
+   "gap": "Posting asks for 3–5+ years of tech communications and fast learning of AI/API products; social-heavy, no stated people leadership, 3 office days a week.",
+   "url": "https://jobs.lever.co/bosonai/8779cf10-789a-4abb-b456-18ca1ecd9d35",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "newOn": "2026-12-01",
+   "sector": "Technology",
+   "rank": 7,
+   "titleSeniority": "manager (matches highest title held)",
+   "peopleLeadership": "no",
+   "orgSize": "small",
+   "labels": [
+    "social-heavy",
+    "small or early-stage",
+    "sole communicator"
+   ],
+   "benefits": [],
+   "benefitsChecked": true,
+   "employerCheck": {
+    "layoffs": "not found; no layoffs reported (search, Dec 2026)",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "not found"
+   },
+   "employerCheckOn": "2026-12-01",
+   "payStatus": "meets target",
+   "arrangement": "Hybrid",
+   "flags": [
+    "no pension",
+    "no benefits mentioned"
+   ],
+   "priority": -7.0
+  },
+  {
+   "id": "loblaw-senior-manager-communications-r2000736784",
+   "company": "Loblaw Companies Limited",
+   "title": "Senior Manager, Communications",
+   "cluster": "Corporate / Internal & External Communications",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Brampton",
+   "work": "Hybrid",
+   "onsiteDays": 4,
+   "posted": "2026-11-25",
+   "deadline": "Not stated",
+   "salary": "$100,000–$132,000/year",
+   "summary": "Corporate communications partner to the CHRO and CFO: culture, benefits and transformation messaging, reputation and issues management; leads one direct report.",
+   "fit": "Internal and executive communications at UJA and senior-leadership advisory with content calendars match the colleague-engagement and storytelling mandate.",
+   "gap": "Posting asks for 7+ years of progressive internal and external corporate communications; 4 office days a week in Brampton.",
+   "url": "https://careers.loblaw.ca/senior-manager-communications/job/R2000736784",
+   "urlSource": "employer",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "newOn": "2026-12-01",
+   "sector": "Retail & consumer goods",
+   "rank": 8,
+   "titleSeniority": "senior manager (one step above past titles)",
+   "peopleLeadership": "yes",
+   "orgSize": "large",
+   "benefits": [],
+   "benefitsChecked": false,
+   "employerCheck": {
+    "layoffs": "Head office cuts in earlier years (about 275 roles, Brampton); no 2026 head office cuts found (trade press)",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "not found"
+   },
+   "employerCheckOn": "2026-12-01",
+   "payStatus": "meets target",
+   "arrangement": "Hybrid",
+   "flags": [
+    "heavy on-site"
+   ],
+   "priority": 3.0
+  },
+  {
+   "id": "ohtn-director-communications",
+   "company": "Ontario HIV Treatment Network (OHTN)",
+   "title": "Director, Communications",
+   "cluster": "University / Research Communications",
+   "tier": "Good fit with stretch",
+   "level": "Target level",
+   "location": "Toronto/GTA — Toronto",
+   "work": "Hybrid",
+   "posted": "2026-10-23",
+   "deadline": "Not stated",
+   "salary": "$100,000–$112,000 CAD/year",
+   "summary": "Lead communications for a provincial HIV research, knowledge-translation and community network, reporting to the Senior Director, Strategic Operations.",
+   "fit": "MA in Applied Health Sciences and research-communication skills plus nonprofit content leadership fit a KT-heavy director role.",
+   "gap": "Director scope and HIV/health-equity research translation are a stretch; French is an asset only; minimum three office days a week.",
+   "url": "https://www.ohtn.on.ca/wp-content/uploads/2026/10/2026.20-director-communications.pdf",
+   "verified": true,
+   "verifiedOn": "2026-12-04",
+   "rank": 9,
+   "sector": "Health & hospital",
+   "urlSource": "employer",
+   "titleSeniority": "director-level (above past titles)",
+   "mission": "Health & wellness",
+   "peopleLeadership": "likely",
+   "payStatus": "meets target",
+   "arrangement": "Hybrid",
+   "priority": 7.0,
+   "rescoredOn": "2026-11-12",
+   "benefitsChecked": false,
+   "flags": [],
+   "employerCheck": {
+    "layoffs": "No OHTN layoffs reported in searches",
+    "leadershipTenure": "not found",
+    "internalPromotion": "not found",
+    "staffReviews": "not found"
+   },
+   "employerCheckOn": "2026-11-12"
+  }
+ ],
+ "feedbackLearning": {
+  "available": true,
+  "exportedAt": "2026-11-24T21:33:28.240Z",
+  "signals": {
+   "fit": 39,
+   "notFit": 159,
+   "withNotes": 29
+  },
+  "adjustments": [
+   {
+    "effect": "Employers you ruled out are excluded",
+    "basis": "2 employers"
+   },
+   {
+    "effect": "Sectors excluded: Gambling, Religious organization, Tobacco",
+    "basis": "ruled out or never considered"
+   },
+   {
+    "effect": "Roles requiring French fluency ranked lower",
+    "basis": "from your notes"
+   },
+   {
+    "effect": "Roles with pay topping out under $80K ranked lower",
+    "basis": "0 of 13 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Other employers ranked lower",
+    "basis": "0 of 5 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Below-target-level roles ranked lower",
+    "basis": "3 of 55 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Coordinator / specialist / officer titles ranked lower",
+    "basis": "4 of 42 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Government & public agencies employers ranked higher",
+    "basis": "2 of 5 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Health & wellness employers ranked higher",
+    "basis": "8 of 22 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Financial services & insurance employers ranked higher",
+    "basis": "8 of 21 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Technology employers ranked higher",
+    "basis": "10 of 26 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Media, telecom & entertainment employers ranked higher",
+    "basis": "2 of 4 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Health & hospital employers ranked higher",
+    "basis": "8 of 15 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Sport & recreation employers ranked higher",
+    "basis": "3 of 4 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Fundraising & philanthropic communications roles ranked higher",
+    "basis": "8 of 12 picks were Fit or Applied, vs 20% overall"
+   },
+   {
+    "effect": "Research & knowledge-translation communications roles ranked higher",
+    "basis": "3 of 3 picks were Fit or Applied, vs 20% overall"
+   }
   ],
-  "previousRunAt": "2026-12-02T03:11:53-05:00"
+  "notices": []
+ },
+ "excludedSectors": [
+  "Gambling",
+  "Religious organization",
+  "Tobacco"
+ ],
+ "previousRunAt": "2026-12-03T03:11:19-05:00"
 }
