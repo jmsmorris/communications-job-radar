@@ -1,4 +1,5 @@
 {
+ "removedByRequest": ["aerovect-content-marketing-manager"],
  "about": "Shared traits for feedback learning. Read by app.js (portal tags/ranking) and scripts/learn_feedback.py (daily search). Employer keys and keywords are matched against lower-case text with punctuation replaced by spaces; employer keys match the start of the employer name.",
  "excludedSectors": [
   "Religious organization",

@@ -381,6 +381,8 @@ def main():
     kept_jobs = []
     for j in d['jobs']:
         key = ckey(j)
+        # Roles Jacob asked to remove stay out, even if they match a role he marked Applied.
+        if j['id'] in TAX.get('removedByRequest', []): removed['reposts'].append(j['id']); continue
         # A role you were not moved ahead on leaves the feed (the portal still lists it under that stage filter).
         if fb.get(j['id'], {}).get('applicationStage') == 'Not moving ahead': removed['reposts'].append(j['id']); continue
         if j['id'] in keep: kept_jobs.append(j); continue
