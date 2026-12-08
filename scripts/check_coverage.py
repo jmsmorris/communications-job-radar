@@ -80,6 +80,11 @@ def check(argv):
         reason = ' '.join(argv[i + 1:]).strip()
         if not reason:
             sys.exit('--waive needs the specific reason a minimum is impossible')
+        if 'commsjobs' in missing_jb and not any(r['type'] == 'jobboard' and r['name'] == 'commsjobs'
+                                                 and r.get('note') == 'curl and browser both failed' for r in rows):
+            sys.exit('WAIVER REFUSED: Comms Jobs Canada is mandatory every day. Run `python3 scripts/commsjobs.py` '
+                     '(it tries curl, then a real browser); a waiver is only accepted after the script itself '
+                     'records that both routes failed.')
         print('WAIVED (quote this in the run summary):', reason)
         for p in problems:
             print(' short:', p)
