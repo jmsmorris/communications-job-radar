@@ -1,9 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:12:24-05:00",
+  "generatedAt": "2026-12-10T03:11:30-05:00",
   "isSampleData": false,
   "source": "Daily Communications Job Feed automation",
-  "excludedClosed": [],
+  "excludedClosed": [
+    {
+      "id": "rethink-pr-manager",
+      "company": "Rethink",
+      "title": "PR Manager",
+      "reason": "Posting no longer on the employer's BambooHR board (removed)",
+      "checkedOn": "2026-12-10"
+    }
+  ],
   "notes": "Run 2026-12-08 (scheduled): 34 employer boards read, 8 of 9 job boards via listing or search (Comms Jobs Canada blocked by Cloudflare, waived), 15 searches (6 ATS-restricted), 7 leads screened (all closed or unreadable), browser leads (5, dated 2026-12-07) all marketing or above band. 0 added; 9 carried-over roles re-checked and still open; 0 closed.",
   "jobs": [
     {
@@ -17,7 +25,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -84,7 +92,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-08",
       "rank": 2,
       "employerCheckOn": "2026-12-08",
@@ -92,8 +100,7 @@
       "payStatus": "above floor",
       "arrangement": "Hybrid",
       "flags": [],
-      "priority": 7.0,
-      "newSinceLastRun": true
+      "priority": 7.0
     },
     {
       "id": "nieuport-aviation-senior-manager-communications",
@@ -113,7 +120,7 @@
       "url": "https://secure.collage.co/jobs/nieuportaviation/65240",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-11-07",
       "sector": "Energy, engineering & infrastructure",
       "rank": 3,
@@ -147,7 +154,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -214,7 +221,7 @@
         "staffReviews": "mixed 2026 Glassdoor reviews incl. culture-strain complaints (Glassdoor 2026)"
       },
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-08",
       "rank": 5,
       "employerCheckOn": "2026-12-08",
@@ -222,46 +229,7 @@
       "payStatus": "meets target",
       "arrangement": "Remote",
       "flags": [],
-      "priority": 4.0,
-      "newSinceLastRun": true
-    },
-    {
-      "id": "rethink-pr-manager",
-      "company": "Rethink",
-      "title": "PR Manager",
-      "cluster": "Agency PR / Account Leadership",
-      "tier": "Good fit with stretch",
-      "level": "Target level",
-      "location": "Toronto/GTA — Toronto",
-      "work": "Hybrid",
-      "posted": "2026-10-15",
-      "deadline": "Not stated",
-      "salary": "$70K - $80K per year",
-      "summary": "Agency PR manager developing integrated PR and content programs for national consumer brands.",
-      "fit": "Co-founding Mile 27 PR plus serving as AthletesCAN's primary media contact give direct agency PR and client-service experience.",
-      "gap": "Posting asks for: 3–5 years PR experience incl. 1–2 years at manager level.",
-      "url": "https://rethinkcanada.bamboohr.com/careers/239",
-      "urlSource": "employer",
-      "verified": true,
-      "verifiedOn": "2026-12-09",
-      "newOn": "2026-11-07",
-      "sector": "PR, marketing & consulting agencies",
-      "rank": 6,
-      "titleSeniority": "manager-level",
-      "peopleLeadership": "likely",
-      "payStatus": "above floor",
-      "arrangement": "Hybrid",
-      "priority": 4.0,
-      "rescoredOn": "2026-11-12",
-      "benefitsChecked": false,
-      "flags": [],
-      "employerCheck": {
-        "layoffs": "About 30 laid off in 2020 pandemic, salaries later restored (Strategy); no recent cuts found",
-        "leadershipTenure": "not found",
-        "internalPromotion": "not found",
-        "staffReviews": "Glassdoor, small sample: favouritism and tenure over merit cited (Jan-Feb 2026), some praise team and work"
-      },
-      "employerCheckOn": "2026-11-12"
+      "priority": 4.0
     },
     {
       "id": "avanade-americas-integrated-communications-lead-r00372029",
@@ -281,10 +249,10 @@
       "url": "https://www.accenture.com/ca-en/careers/jobdetails?id=R00372029_en",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-01",
       "sector": "Technology",
-      "rank": 7,
+      "rank": 6,
       "titleSeniority": "lead (senior communications role, pay tops above $75K)",
       "peopleLeadership": "not stated",
       "orgSize": "large",
@@ -321,14 +289,14 @@
       "url": "https://login.hrwize.com/hr/recruitment/role/9615c99c11618cd88afdb71e145320f9/53620",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "sector": "Health & hospital",
       "mission": "Health & wellness",
       "peopleLeadership": "no",
       "orgSize": "large",
       "addedBy": "Jacob (manual, already applied)",
       "titleSeniority": "Senior Copywriter (IC)",
-      "rank": 8,
+      "rank": 7,
       "payStatus": "above floor",
       "arrangement": "Hybrid",
       "flags": [
@@ -356,10 +324,10 @@
       "url": "https://jobs.lever.co/bosonai/8779cf10-789a-4abb-b456-18ca1ecd9d35",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-01",
       "sector": "Technology",
-      "rank": 9,
+      "rank": 8,
       "titleSeniority": "manager (matches highest title held)",
       "peopleLeadership": "no",
       "orgSize": "small",
@@ -404,10 +372,10 @@
       "url": "https://careers.loblaw.ca/senior-manager-communications/job/R2000736784",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-01",
       "sector": "Retail & consumer goods",
-      "rank": 10,
+      "rank": 9,
       "titleSeniority": "senior manager (one step above past titles)",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -444,8 +412,8 @@
       "gap": "Director scope and HIV/health-equity research translation are a stretch; French is an asset only; minimum three office days a week.",
       "url": "https://www.ohtn.on.ca/wp-content/uploads/2026/10/2026.20-director-communications.pdf",
       "verified": true,
-      "verifiedOn": "2026-12-09",
-      "rank": 11,
+      "verifiedOn": "2026-12-10",
+      "rank": 10,
       "sector": "Health & hospital",
       "urlSource": "employer",
       "titleSeniority": "director-level (above past titles)",
@@ -500,16 +468,15 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-08",
-      "rank": 12,
+      "rank": 11,
       "employerCheckOn": "2026-12-08",
       "addedBy": "Comms Jobs Canada refresh",
       "payStatus": "meets target",
       "arrangement": "Remote",
       "flags": [],
-      "priority": 4.5,
-      "newSinceLastRun": true
+      "priority": 4.5
     },
     {
       "id": "waabi-director-of-communications",
@@ -546,9 +513,9 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-09",
+      "verifiedOn": "2026-12-10",
       "newOn": "2026-12-08",
-      "rank": 13,
+      "rank": 12,
       "employerCheckOn": "2026-12-08",
       "addedBy": "Comms Jobs Canada refresh",
       "payStatus": "pay not stated",
@@ -556,8 +523,7 @@
       "flags": [
         "no pension"
       ],
-      "priority": -2.5,
-      "newSinceLastRun": true
+      "priority": -2.5
     }
   ],
   "feedbackLearning": {
@@ -641,5 +607,5 @@
     "Religious organization",
     "Tobacco"
   ],
-  "previousRunAt": "2026-12-08T03:11:24-05:00"
+  "previousRunAt": "2026-12-09T03:12:24-05:00"
 }
