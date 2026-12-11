@@ -1,18 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:11:30-05:00",
+  "generatedAt": "2026-12-11T03:15:06-05:00",
   "isSampleData": false,
   "source": "Daily Communications Job Feed automation",
-  "excludedClosed": [
-    {
-      "id": "rethink-pr-manager",
-      "company": "Rethink",
-      "title": "PR Manager",
-      "reason": "Posting no longer on the employer's BambooHR board (removed)",
-      "checkedOn": "2026-12-10"
-    }
-  ],
-  "notes": "Run 2026-12-08 (scheduled): 34 employer boards read, 8 of 9 job boards via listing or search (Comms Jobs Canada blocked by Cloudflare, waived), 15 searches (6 ATS-restricted), 7 leads screened (all closed or unreadable), browser leads (5, dated 2026-12-07) all marketing or above band. 0 added; 9 carried-over roles re-checked and still open; 0 closed.",
+  "excludedClosed": [],
+  "notes": "Run 2026-12-11 (scheduled): 21 employer boards read, 9 of 9 job boards (Comms Jobs Canada read via curl, 52 candidates), 23 searches (6 ATS-restricted), 8 leads opened/screened. 0 added; 12 carried-over roles re-checked and still open; 0 closed.",
   "jobs": [
     {
       "company": "Toronto Hydro",
@@ -25,7 +17,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -92,7 +84,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-08",
       "rank": 2,
       "employerCheckOn": "2026-12-08",
@@ -120,7 +112,7 @@
       "url": "https://secure.collage.co/jobs/nieuportaviation/65240",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-11-07",
       "sector": "Energy, engineering & infrastructure",
       "rank": 3,
@@ -154,7 +146,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -221,7 +213,7 @@
         "staffReviews": "mixed 2026 Glassdoor reviews incl. culture-strain complaints (Glassdoor 2026)"
       },
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-08",
       "rank": 5,
       "employerCheckOn": "2026-12-08",
@@ -249,7 +241,7 @@
       "url": "https://www.accenture.com/ca-en/careers/jobdetails?id=R00372029_en",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-01",
       "sector": "Technology",
       "rank": 6,
@@ -289,7 +281,7 @@
       "url": "https://login.hrwize.com/hr/recruitment/role/9615c99c11618cd88afdb71e145320f9/53620",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "sector": "Health & hospital",
       "mission": "Health & wellness",
       "peopleLeadership": "no",
@@ -324,7 +316,7 @@
       "url": "https://jobs.lever.co/bosonai/8779cf10-789a-4abb-b456-18ca1ecd9d35",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-01",
       "sector": "Technology",
       "rank": 8,
@@ -372,7 +364,7 @@
       "url": "https://careers.loblaw.ca/senior-manager-communications/job/R2000736784",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-01",
       "sector": "Retail & consumer goods",
       "rank": 9,
@@ -412,7 +404,7 @@
       "gap": "Director scope and HIV/health-equity research translation are a stretch; French is an asset only; minimum three office days a week.",
       "url": "https://www.ohtn.on.ca/wp-content/uploads/2026/10/2026.20-director-communications.pdf",
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "rank": 10,
       "sector": "Health & hospital",
       "urlSource": "employer",
@@ -468,7 +460,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-08",
       "rank": 11,
       "employerCheckOn": "2026-12-08",
@@ -513,7 +505,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-10",
+      "verifiedOn": "2026-12-11",
       "newOn": "2026-12-08",
       "rank": 12,
       "employerCheckOn": "2026-12-08",
@@ -607,5 +599,5 @@
     "Religious organization",
     "Tobacco"
   ],
-  "previousRunAt": "2026-12-09T03:12:24-05:00"
+  "previousRunAt": "2026-12-10T03:11:30-05:00"
 }
