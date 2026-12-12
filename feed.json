@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:15:06-05:00",
+  "generatedAt": "2026-12-12T03:15:43-05:00",
   "isSampleData": false,
   "source": "Daily Communications Job Feed automation",
   "excludedClosed": [],
-  "notes": "Run 2026-12-11 (scheduled): 21 employer boards read, 9 of 9 job boards (Comms Jobs Canada read via curl, 52 candidates), 23 searches (6 ATS-restricted), 8 leads opened/screened. 0 added; 12 carried-over roles re-checked and still open; 0 closed.",
+  "notes": "Run 2026-12-12 (scheduled): 24 employer boards read, 9 of 9 job boards (Comms Jobs Canada read via curl, 51 candidates), 17 searches (6 ATS-restricted), 11 leads opened/screened. 0 added; 12 carried-over roles re-checked (10 confirmed live; Clio and Avanade pages blocked today, kept on yesterday's verification); 0 closed.",
   "jobs": [
     {
       "company": "Toronto Hydro",
@@ -17,7 +17,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -84,7 +84,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-12-08",
       "rank": 2,
       "employerCheckOn": "2026-12-08",
@@ -112,7 +112,7 @@
       "url": "https://secure.collage.co/jobs/nieuportaviation/65240",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-11-07",
       "sector": "Energy, engineering & infrastructure",
       "rank": 3,
@@ -146,7 +146,7 @@
       "salary": "$116,487 - $145,609 Annually (plus 15% target variable performance pay)",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "sector": "Energy, engineering & infrastructure",
       "peopleLeadership": "yes",
       "orgSize": "large",
@@ -281,7 +281,7 @@
       "url": "https://login.hrwize.com/hr/recruitment/role/9615c99c11618cd88afdb71e145320f9/53620",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "sector": "Health & hospital",
       "mission": "Health & wellness",
       "peopleLeadership": "no",
@@ -316,7 +316,7 @@
       "url": "https://jobs.lever.co/bosonai/8779cf10-789a-4abb-b456-18ca1ecd9d35",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-12-01",
       "sector": "Technology",
       "rank": 8,
@@ -364,7 +364,7 @@
       "url": "https://careers.loblaw.ca/senior-manager-communications/job/R2000736784",
       "urlSource": "employer",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-12-01",
       "sector": "Retail & consumer goods",
       "rank": 9,
@@ -404,7 +404,7 @@
       "gap": "Director scope and HIV/health-equity research translation are a stretch; French is an asset only; minimum three office days a week.",
       "url": "https://www.ohtn.on.ca/wp-content/uploads/2026/10/2026.20-director-communications.pdf",
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "rank": 10,
       "sector": "Health & hospital",
       "urlSource": "employer",
@@ -460,7 +460,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-12-08",
       "rank": 11,
       "employerCheckOn": "2026-12-08",
@@ -505,7 +505,7 @@
         "staffReviews": "not found"
       },
       "verified": true,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "newOn": "2026-12-08",
       "rank": 12,
       "employerCheckOn": "2026-12-08",
@@ -599,5 +599,5 @@
     "Religious organization",
     "Tobacco"
   ],
-  "previousRunAt": "2026-12-10T03:11:30-05:00"
+  "previousRunAt": "2026-12-11T03:15:06-05:00"
 }
