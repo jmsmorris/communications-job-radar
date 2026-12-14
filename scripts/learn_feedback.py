@@ -239,7 +239,8 @@ REASON_PREFIXES = {'junior': ('level:', 'seniority:'), 'pay': ('pay:',), 'work':
 def signal_weight(f):
     if f.get('status') == 'not-fit':
         return -1
-    if f.get('applicationStage') not in (None, 'Not applied') or f.get('status') == 'applied':
+    # Closed means the posting went away, not that you applied: it is no preference signal.
+    if f.get('applicationStage') not in (None, 'Not applied', 'Closed') or f.get('status') == 'applied':
         return 1.5
     return 1 if f.get('status') == 'fit' else 0
 
@@ -377,7 +378,7 @@ def main():
     french_req = re.compile(r'french[^.;]{0,40}(required|mandatory|essential)|bilingual(ism)?[^.;]{0,40}(required|mandatory|essential)|(required|must)[^.;]{0,40}(french|bilingual)', re.I)
 
     # Exclusions. A role with its own Fit/Applied feedback always stays.
-    removed = {'notfit': [], 'reposts': [], 'employer': [], 'sector': []}
+    removed = {'notfit': [], 'reposts': [], 'closed': [], 'employer': [], 'sector': []}
     kept_jobs = []
     for j in d['jobs']:
         key = ckey(j)
@@ -385,6 +386,8 @@ def main():
         if j['id'] in TAX.get('removedByRequest', []): removed['reposts'].append(j['id']); continue
         # A role you were not moved ahead on leaves the feed (the portal still lists it under that stage filter).
         if fb.get(j['id'], {}).get('applicationStage') == 'Not moving ahead': removed['reposts'].append(j['id']); continue
+        # A role you marked Closed (posting gone) leaves the feed. Only that posting: a later repost may be a real reopening.
+        if fb.get(j['id'], {}).get('applicationStage') == 'Closed': removed['closed'].append(j['id']); continue
         if j['id'] in keep: kept_jobs.append(j); continue
         if fb.get(j['id'], {}).get('status') == 'not-fit' or key in nf_keys: removed['notfit'].append(j['id']); continue
         if key in closed_out: removed['reposts'].append(j['id']); continue
@@ -441,6 +444,7 @@ def main():
     labels = {t: label for j in hist.values() if j.get('company') for t, label in traits(j)}
     adj = []
     if removed['notfit']: adj.append({'effect': 'Roles you marked Not a fit, and reposts of them, are excluded', 'basis': '%d removed this run' % len(removed['notfit'])})
+    if removed['closed']: adj.append({'effect': 'Roles you marked Closed (posting gone) are excluded', 'basis': '%d removed this run' % len(removed['closed'])})
     if removed['reposts']: adj.append({'effect': 'Roles where you were not moved ahead, and reposts of them, are excluded', 'basis': '%d removed this run' % len(removed['reposts'])})
     if blocked_employers: adj.append({'effect': 'Employers you ruled out are excluded', 'basis': '%d employers' % len(blocked_employers)})
     adj.append({'effect': 'Sectors excluded: ' + ', '.join(sorted(blocked_sectors)), 'basis': 'ruled out or never considered'})

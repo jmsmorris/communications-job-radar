@@ -6,7 +6,7 @@ create table if not exists public.job_applications (
   user_id uuid not null references auth.users(id) on delete cascade,
   job_id text not null,
   application_stage text not null default 'Not applied'
-    check (application_stage in ('Not applied','Applied','Screening','Interview','Offer','Not moving ahead')),
+    check (application_stage in ('Not applied','Applied','Screening','Interview','Offer','Not moving ahead','Closed')),
   feedback_status text
     check (feedback_status is null or feedback_status in ('fit','not-fit','applied')),
   notes text not null default '',
