@@ -1,25 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T03:16:43-05:00",
+  "generatedAt": "2026-12-19T03:16:17-05:00",
   "isSampleData": false,
   "source": "Daily Communications Job Feed automation",
-  "excludedClosed": [
-    {
-      "id": "toronto-hydro-manager-internal-communications-events",
-      "company": "Toronto Hydro",
-      "title": "Manager, Internal Communications & Events",
-      "reason": "Posting page states applications are now closed",
-      "checkedOn": "2026-12-18"
-    },
-    {
-      "id": "toronto-hydro-manager-external-communications-marketing-brand",
-      "company": "Toronto Hydro",
-      "title": "Manager, External Communications (Marketing and Brand)",
-      "reason": "Posting page states applications are now closed",
-      "checkedOn": "2026-12-18"
-    }
-  ],
-  "notes": "Run 2026-12-18 (scheduled): 40 employer boards read, 9 of 9 job boards (Comms Jobs Canada read via curl), 16 searches (6 ATS-restricted), 20 leads opened/screened. 0 added; 11 carried-over roles re-checked (10 confirmed live; Clio page rate-limited today, kept on 2026-12-11 verification); 2 closed.",
+  "excludedClosed": [],
+  "notes": "Run 2026-12-19 (scheduled): 25 employer boards read, 9 of 9 job boards (Comms Jobs Canada read via curl), 16 searches (7 ATS-restricted), 20 leads opened/screened (5 browser leads screened as marketing roles). 0 added; 10 carried-over roles re-checked (9 confirmed live; Clio page rate-limited again, kept on 2026-12-11 verification); 0 closed.",
   "jobs": [
     {
       "id": "city-of-brampton-sr-advisor-media-relations-677",
@@ -529,5 +514,5 @@
     "Religious organization",
     "Tobacco"
   ],
-  "previousRunAt": "2026-12-17T03:14:41-05:00"
+  "previousRunAt": "2026-12-18T03:16:43-05:00"
 }

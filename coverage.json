@@ -3,7 +3,7 @@
     "mozilla": {
       "url": "",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "changedotorgsourcing": {
@@ -27,13 +27,13 @@
     "varicent": {
       "url": "",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "wealthsimple": {
       "url": "https://api.ashbyhq.com/posting-api/job-board/wealthsimple",
       "method": "ashby",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "faire": {
@@ -57,7 +57,7 @@
     "1password": {
       "url": "https://jobs.ashbyhq.com/1password",
       "method": "ashby",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "shopify": {
@@ -81,7 +81,7 @@
     "cloudbeds": {
       "url": "",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "remotewoman": {
@@ -99,13 +99,13 @@
     "stackadapt": {
       "url": "",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "achievers": {
       "url": "https://api.lever.co/v0/postings/achievers?mode=json",
       "method": "lever",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "ecobee": {
@@ -117,7 +117,7 @@
     "eqbank": {
       "url": "",
       "method": "lever",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "flynncompanies": {
@@ -135,7 +135,7 @@
     "neo": {
       "url": "https://api.ashbyhq.com/posting-api/job-board/neofinancial",
       "method": "ashby",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "paymentus": {
@@ -147,13 +147,13 @@
     "lightspeedhq": {
       "url": "https://api.ashbyhq.com/posting-api/job-board/lightspeedhq",
       "method": "ashby",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "cohere": {
       "url": "",
       "method": "ashby",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "knockri": {
@@ -225,13 +225,13 @@
     "aip-connect": {
       "url": "https://jobs.lever.co/aipconnect",
       "method": "lever",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "caseware": {
       "url": "https://jobs.lever.co/caseware",
       "method": "lever",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "viral-nation": {
@@ -249,19 +249,19 @@
     "csmc": {
       "url": "https://csmc.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "rethink": {
       "url": "https://rethinkcanada.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "sportswork": {
       "url": "https://sportswork.ca/wp-json/wp/v2/job-listings",
       "method": "html",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "league": {
@@ -315,7 +315,7 @@
     "paralympic": {
       "url": "https://paralympic.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "halton-healthcare": {
@@ -333,13 +333,13 @@
     "questrade": {
       "url": "https://job-boards.greenhouse.io/questrade",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "toronto": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "city-of-toronto": {
@@ -351,43 +351,43 @@
     "sirc": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "charityvillage": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "jobbank": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "ops": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "hamilton": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "gcjobs": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "hillel": {
       "url": "https://job-boards.greenhouse.io/hillel",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "afptoronto": {
@@ -417,7 +417,7 @@
     "uja": {
       "url": "https://uja.bamboohr.com/careers/list",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "hamilton-health-sciences": {
@@ -531,7 +531,7 @@
     "city-of-hamilton": {
       "url": "https://cityofhamilton.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "mississauga": {
@@ -555,7 +555,7 @@
     "hoopp": {
       "url": "https://hoopp.wd10.myworkdayjobs.com/hoopp",
       "method": "workday",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "omers": {
@@ -585,13 +585,13 @@
     "pcpa": {
       "url": "https://pcpacorp.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "national-pr": {
       "url": "https://job-boards.greenhouse.io/national",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "craft-pr": {
@@ -615,7 +615,7 @@
     "affirm": {
       "url": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
       "method": "greenhouse",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2026-12-19",
       "lastResult": "ok"
     },
     "oma": {
