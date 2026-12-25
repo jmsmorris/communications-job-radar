@@ -165,20 +165,20 @@
     "td": {
       "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
       "method": "workday",
-      "lastChecked": "2026-12-21",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "cibc": {
       "url": "https://cibc.wd3.myworkdayjobs.com/search",
       "method": "workday",
-      "lastChecked": "2026-12-21",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "manulife": {
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "rogers": {
       "url": "https://jobs.rogers.com/search/",
@@ -189,38 +189,38 @@
     "mlse": {
       "url": "https://mlse.wd3.myworkdayjobs.com/mlse",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "mars": {
       "url": "https://mars.wd3.myworkdayjobs.com/External",
       "method": "workday",
-      "lastChecked": "2026-12-20",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "fidelity-canada": {
       "url": "https://fil.wd3.myworkdayjobs.com/fidelitycanada",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "four-seasons": {
       "url": "https://fourseasons.wd3.myworkdayjobs.com/search",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "interpublic-omc": {
       "url": "https://interpublic.wd5.myworkdayjobs.com/OMC",
       "method": "workday",
-      "lastChecked": "2026-12-20",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "brock": {
       "url": "https://brocku.wd3.myworkdayjobs.com/brocku_careers",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "aip-connect": {
       "url": "https://jobs.lever.co/aipconnect",
@@ -249,19 +249,19 @@
     "csmc": {
       "url": "https://csmc.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "rethink": {
       "url": "https://rethinkcanada.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "sportswork": {
       "url": "https://sportswork.ca/wp-json/wp/v2/job-listings",
       "method": "html",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "league": {
@@ -315,20 +315,20 @@
     "paralympic": {
       "url": "https://paralympic.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "halton-healthcare": {
       "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1",
       "method": "smartrecruiters",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "bmo": {
       "url": "https://bmo.wd3.myworkdayjobs.com/External",
       "method": "workday",
-      "lastChecked": "2026-12-21",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "questrade": {
       "url": "https://job-boards.greenhouse.io/questrade",
@@ -339,7 +339,7 @@
     "toronto": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "city-of-toronto": {
@@ -351,37 +351,37 @@
     "sirc": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "charityvillage": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "jobbank": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "ops": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "hamilton": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "gcjobs": {
       "url": "",
       "method": "search",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "hillel": {
@@ -399,8 +399,8 @@
     "equinix": {
       "url": "https://equinix.wd1.myworkdayjobs.com/External",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "humber-river-health": {
       "url": "https://careersen-hrrh.icims.com/",
@@ -417,7 +417,7 @@
     "uja": {
       "url": "https://uja.bamboohr.com/careers/list",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "hamilton-health-sciences": {
@@ -531,7 +531,7 @@
     "city-of-hamilton": {
       "url": "https://cityofhamilton.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "mississauga": {
@@ -555,37 +555,37 @@
     "hoopp": {
       "url": "https://hoopp.wd10.myworkdayjobs.com/hoopp",
       "method": "workday",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "omers": {
       "url": "https://omers.wd3.myworkdayjobs.com/omers_External",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "enbridge": {
       "url": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "rbc": {
       "url": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "sunlife": {
       "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
       "method": "workday",
-      "lastChecked": "2026-12-20",
-      "lastResult": "blocked"
+      "lastChecked": "2026-12-25",
+      "lastResult": "ok"
     },
     "pcpa": {
       "url": "https://pcpacorp.bamboohr.com/careers",
       "method": "bamboohr",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2026-12-25",
       "lastResult": "ok"
     },
     "national-pr": {
